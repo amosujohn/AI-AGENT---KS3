@@ -1,0 +1,5 @@
+git init
+git remote add origin https://github.com/<your-username>/ks3-tutor.git
+git add.
+git commit -m "KS3 Tutor first commit"
+git push -u origin main
